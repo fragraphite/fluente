@@ -1,0 +1,1681 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FLUENTÉ — Shadows of Elegance | Dark Luxury Streetwear</title>
+  <!-- Google Fonts: Cinzel, Playfair Display & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root {
+      --bg-obsidian: #0A0A0A;
+      --bg-charcoal: #141414;
+      --bg-slate: #1C1C1E;
+      --border-subtle: #2A2A2E;
+      --text-bone: #E8E6E1;
+      --text-ash: #8E8C88;
+      --accent-silver: #C4C2BE;
+      --accent-metallic: #8B7355;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-obsidian);
+      color: var(--text-bone);
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-obsidian);
+      color: var(--text-bone);
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+      margin: 0;
+    }
+
+    .font-gothic {
+      font-family: 'Cinzel', 'Playfair Display', Georgia, serif;
+    }
+
+    .font-editorial {
+      font-family: 'Playfair Display', Georgia, serif;
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: var(--bg-obsidian);
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #2A2A2E;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #8E8C88;
+    }
+
+    /* Subtle Fade Animation */
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(12px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .animate-view {
+      animation: fadeInUp 0.45s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    /* Announcement bar fade */
+    @keyframes announceFade {
+      0%, 100% { opacity: 0; transform: translateY(4px); }
+      10%, 90% { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Custom range slider */
+    input[type="range"] {
+      accent-color: #C4C2BE;
+    }
+
+    /* Product image hover zoom */
+    .product-img-wrap img {
+      transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1), filter 0.5s ease;
+    }
+    .product-card:hover .product-img-wrap img {
+      transform: scale(1.05);
+      filter: grayscale(0%) contrast(1.05);
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- ====================================================================== -->
+  <!-- 1. ANNOUNCEMENT BAR                                                    -->
+  <!-- ====================================================================== -->
+  <div class="bg-[#141414] border-b border-[#2A2A2E] text-[#C4C2BE] text-[10px] sm:text-[11px] tracking-[0.22em] uppercase py-2.5 px-4 text-center">
+    <span id="announcement-text">Complimentary Worldwide Shipping on Orders Over $200 · Use Code <strong class="text-white">FLUENTE10</strong> for 10% Off</span>
+  </div>
+
+  <!-- ====================================================================== -->
+  <!-- 2. STICKY NAVIGATION BAR                                               -->
+  <!-- ====================================================================== -->
+  <header class="sticky top-0 z-40 bg-[#0A0A0A]/92 backdrop-blur-md border-b border-[#2A2A2E]">
+    <div class="max-w-[1440px] mx-auto px-4 sm:px-6 md:px-10 h-20 flex items-center justify-between gap-4">
+      <!-- Left: Mobile Menu Trigger + Logo -->
+      <div class="flex items-center gap-3">
+        <button id="mobile-menu-btn" onclick="openMobileMenu()" class="lg:hidden p-2 -ml-2 text-[#E8E6E1] hover:text-white" aria-label="Open Navigation Menu">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+
+        <button onclick="navigate('home')" class="flex items-center gap-2.5 group focus:outline-none text-left" aria-label="FLUENTÉ Home">
+          <!-- Custom Inline SVG Monogram 'F' (Brushed Silver) -->
+          <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-8 h-8 shrink-0">
+            <path d="M28 18C38 18 42 22 42 32V52L58 48V24H72C84 24 91 31 94 42C94 42 96 26 92 18H28Z" fill="#C4C2BE"/>
+            <path d="M42 64V94C42 102 38 106 28 108H74C64 106 58 102 58 94V60L42 64Z" fill="#C4C2BE"/>
+            <path d="M62 69C70 69 75 64 78 57V84C75 76 70 71 62 69Z" fill="#C4C2BE" opacity="0.9"/>
+            <path d="M10 82C26 62 46 56 68 53C90 50 105 40 114 26C106 44 92 56 68 60C44 64 26 70 10 82Z" fill="#E8E6E1"/>
+          </svg>
+          <div class="flex flex-col leading-none">
+            <span class="font-gothic text-xl sm:text-2xl tracking-[0.28em] font-semibold text-[#E8E6E1] group-hover:text-white transition-colors">FLUENTÉ</span>
+            <span class="text-[8px] tracking-[0.34em] uppercase mt-1 text-[#8E8C88]">The Art of Elegance</span>
+          </div>
+        </button>
+      </div>
+
+      <!-- Center: Desktop Nav Links -->
+      <nav class="hidden lg:flex items-center gap-6 xl:gap-7 text-[11px] tracking-[0.18em] uppercase font-medium">
+        <button onclick="navigate('home')" class="nav-link text-[#8E8C88] hover:text-white transition-colors">Home</button>
+        <button onclick="navigate('shop', { category: 'All' })" class="nav-link text-[#8E8C88] hover:text-white transition-colors">Shop</button>
+        <button onclick="navigate('shop', { category: 'Hoodies' })" class="nav-link text-[#8E8C88] hover:text-white transition-colors">Hoodies</button>
+        <button onclick="navigate('shop', { category: 'Jackets' })" class="nav-link text-[#8E8C88] hover:text-white transition-colors">Jackets</button>
+        <button onclick="navigate('shop', { category: 'Trousers' })" class="nav-link text-[#8E8C88] hover:text-white transition-colors">Trousers</button>
+        <button onclick="navigate('shop', { category: 'New Arrivals' })" class="nav-link text-[#8E8C88] hover:text-white transition-colors">New Arrivals</button>
+        <button onclick="navigate('about')" class="nav-link text-[#8E8C88] hover:text-white transition-colors">About</button>
+        <button onclick="navigate('contact')" class="nav-link text-[#8E8C88] hover:text-white transition-colors">Contact</button>
+      </nav>
+
+      <!-- Right: Action Icons -->
+      <div class="flex items-center gap-1.5 sm:gap-3 text-[#E8E6E1]">
+        <button onclick="openSearch()" class="p-2 hover:text-white transition-colors" aria-label="Search">
+          <svg class="w-[18px] h-[18px]" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path stroke-linecap="round" d="m20 20-3.5-3.5"/></svg>
+        </button>
+        <button onclick="navigate('wishlist')" class="relative p-2 hover:text-white transition-colors" aria-label="Wishlist">
+          <svg class="w-[18px] h-[18px]" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+          <span id="wishlist-badge" class="hidden absolute top-0.5 right-0.5 w-4 h-4 rounded-full bg-[#E8E6E1] text-[#0A0A0A] text-[9px] font-bold flex items-center justify-center">0</span>
+        </button>
+        <button onclick="openCartDrawer()" class="relative p-2 hover:text-white transition-colors" aria-label="Shopping Bag">
+          <svg class="w-[18px] h-[18px]" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 7h12l1 13H5L6 7z"/><path stroke-linecap="round" d="M9 7a3 3 0 0 1 6 0"/></svg>
+          <span id="cart-badge" class="hidden absolute top-0.5 right-0.5 w-4 h-4 rounded-full bg-[#E8E6E1] text-[#0A0A0A] text-[9px] font-bold flex items-center justify-center">0</span>
+        </button>
+        <button onclick="navigate('account')" class="p-2 hover:text-white transition-colors" aria-label="Account">
+          <svg class="w-[18px] h-[18px]" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path stroke-linecap="round" d="M4 20c1.5-4 5-6 8-6s6.5 2 8 6"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ====================================================================== -->
+  <!-- MAIN DYNAMIC VIEW CONTAINER                                            -->
+  <!-- ====================================================================== -->
+  <main id="app-main" class="flex-1"></main>
+
+  <!-- ====================================================================== -->
+  <!-- FOOTER                                                                 -->
+  <!-- ====================================================================== -->
+  <footer class="bg-[#0A0A0A] border-t border-[#2A2A2E] pt-16 pb-10 px-6 md:px-12 mt-auto">
+    <div class="max-w-[1440px] mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 border-b border-[#2A2A2E] pb-12 mb-8">
+      <!-- Brand Column -->
+      <div class="space-y-4">
+        <div class="flex items-center gap-2.5">
+          <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-8 h-8">
+            <path d="M28 18C38 18 42 22 42 32V52L58 48V24H72C84 24 91 31 94 42C94 42 96 26 92 18H28Z" fill="#C4C2BE"/>
+            <path d="M42 64V94C42 102 38 106 28 108H74C64 106 58 102 58 94V60L42 64Z" fill="#C4C2BE"/>
+            <path d="M10 82C26 62 46 56 68 53C90 50 105 40 114 26C106 44 92 56 68 60C44 64 26 70 10 82Z" fill="#E8E6E1"/>
+          </svg>
+          <div>
+            <span class="font-gothic text-xl tracking-[0.26em] text-[#E8E6E1] block">FLUENTÉ</span>
+            <span class="text-[8px] tracking-[0.3em] uppercase text-[#8E8C88]">The Art of Elegance</span>
+          </div>
+        </div>
+        <p class="text-xs text-[#8E8C88] leading-relaxed max-w-xs">
+          Dark monochrome luxury streetwear crafted from heavyweight fleece, raw selvedge denim, and matte full-grain leather.
+        </p>
+      </div>
+
+      <!-- Archive Links -->
+      <div>
+        <h4 class="text-[11px] tracking-[0.22em] uppercase text-white font-semibold mb-4">Archive</h4>
+        <ul class="space-y-2.5 text-xs text-[#8E8C88]">
+          <li><button onclick="navigate('shop', { category: 'Hoodies' })" class="hover:text-white transition-colors">Hoodies</button></li>
+          <li><button onclick="navigate('shop', { category: 'Sweatshirts' })" class="hover:text-white transition-colors">Sweatshirts</button></li>
+          <li><button onclick="navigate('shop', { category: 'Jackets' })" class="hover:text-white transition-colors">Jackets</button></li>
+          <li><button onclick="navigate('shop', { category: 'Trousers' })" class="hover:text-white transition-colors">Trousers</button></li>
+          <li><button onclick="navigate('shop', { category: 'Jeans' })" class="hover:text-white transition-colors">Jeans</button></li>
+        </ul>
+      </div>
+
+      <!-- Client Care -->
+      <div>
+        <h4 class="text-[11px] tracking-[0.22em] uppercase text-white font-semibold mb-4">Client Care</h4>
+        <ul class="space-y-2.5 text-xs text-[#8E8C88]">
+          <li><button onclick="navigate('about')" class="hover:text-white transition-colors">About FLUENTÉ</button></li>
+          <li><button onclick="navigate('contact')" class="hover:text-white transition-colors">Contact Us</button></li>
+          <li><button onclick="navigate('account')" class="hover:text-white transition-colors">Account & Orders</button></li>
+          <li><button onclick="navigate('wishlist')" class="hover:text-white transition-colors">Saved Wishlist</button></li>
+          <li><button onclick="navigate('cart')" class="hover:text-white transition-colors">Shopping Bag</button></li>
+        </ul>
+      </div>
+
+      <!-- Newsletter & Studio -->
+      <div>
+        <h4 class="text-[11px] tracking-[0.22em] uppercase text-white font-semibold mb-4">Inner Circle</h4>
+        <p class="text-xs text-[#8E8C88] mb-3">Private archive drops & 10% off your first order.</p>
+        <form onsubmit="handleFooterNewsletter(event)" class="flex gap-2 mb-4">
+          <input id="footer-nl-email" type="email" placeholder="Email address" class="flex-1 min-w-0 px-3 py-2 bg-[#141414] border border-[#2A2A2E] text-xs text-[#E8E6E1] focus:outline-none focus:border-[#C4C2BE]" />
+          <button type="submit" class="px-4 py-2 bg-[#E8E6E1] text-[#0A0A0A] text-[10px] tracking-[0.18em] uppercase font-semibold hover:bg-white transition-colors">Join</button>
+        </form>
+        <p class="text-[11px] text-[#8E8C88]">Islamabad, Pakistan · support@fluente.example</p>
+      </div>
+    </div>
+
+    <div class="max-w-[1440px] mx-auto flex flex-col sm:flex-row justify-between items-center gap-4 text-[11px] text-[#8E8C88]">
+      <p>© 2026 FLUENTÉ. All rights reserved.</p>
+      <p>Portfolio Demo Storefront — Simulated checkout & authentication only.</p>
+    </div>
+  </footer>
+
+  <!-- ====================================================================== -->
+  <!-- MOBILE NAVIGATION DRAWER                                               -->
+  <!-- ====================================================================== -->
+  <div id="mobile-menu" class="fixed inset-0 z-50 hidden">
+    <div class="fixed inset-0 bg-black/80" onclick="closeMobileMenu()"></div>
+    <div class="relative w-72 max-w-[82vw] h-full bg-[#141414] border-r border-[#2A2A2E] p-6 flex flex-col shadow-2xl">
+      <div class="flex items-center justify-between border-b border-[#2A2A2E] pb-4 mb-6">
+        <span class="font-gothic text-lg tracking-[0.25em] text-[#E8E6E1]">FLUENTÉ</span>
+        <button onclick="closeMobileMenu()" class="text-[#E8E6E1] p-1" aria-label="Close Menu">✕</button>
+      </div>
+      <nav class="flex flex-col gap-4 text-xs tracking-[0.2em] uppercase font-medium">
+        <button onclick="navigate('home'); closeMobileMenu();" class="text-left py-1.5 text-[#E8E6E1] hover:text-white">Home</button>
+        <button onclick="navigate('shop', { category: 'All' }); closeMobileMenu();" class="text-left py-1.5 text-[#E8E6E1] hover:text-white">All Apparel</button>
+        <button onclick="navigate('shop', { category: 'Hoodies' }); closeMobileMenu();" class="text-left py-1.5 text-[#E8E6E1] hover:text-white">Hoodies</button>
+        <button onclick="navigate('shop', { category: 'Sweatshirts' }); closeMobileMenu();" class="text-left py-1.5 text-[#E8E6E1] hover:text-white">Sweatshirts</button>
+        <button onclick="navigate('shop', { category: 'Jackets' }); closeMobileMenu();" class="text-left py-1.5 text-[#E8E6E1] hover:text-white">Jackets</button>
+        <button onclick="navigate('shop', { category: 'Trousers' }); closeMobileMenu();" class="text-left py-1.5 text-[#E8E6E1] hover:text-white">Trousers</button>
+        <button onclick="navigate('shop', { category: 'Jeans' }); closeMobileMenu();" class="text-left py-1.5 text-[#E8E6E1] hover:text-white">Jeans</button>
+        <button onclick="navigate('shop', { category: 'New Arrivals' }); closeMobileMenu();" class="text-left py-1.5 text-[#E8E6E1] hover:text-white">New Arrivals</button>
+        <div class="border-t border-[#2A2A2E] my-2"></div>
+        <button onclick="navigate('about'); closeMobileMenu();" class="text-left py-1.5 text-[#8E8C88] hover:text-white">About</button>
+        <button onclick="navigate('contact'); closeMobileMenu();" class="text-left py-1.5 text-[#8E8C88] hover:text-white">Contact</button>
+        <button onclick="navigate('account'); closeMobileMenu();" class="text-left py-1.5 text-[#8E8C88] hover:text-white">Account</button>
+      </nav>
+    </div>
+  </div>
+
+  <!-- ====================================================================== -->
+  <!-- SEARCH OVERLAY                                                         -->
+  <!-- ====================================================================== -->
+  <div id="search-overlay" class="fixed inset-0 z-50 hidden bg-black/85 backdrop-blur-sm flex items-start justify-center pt-20 px-4">
+    <div class="w-full max-w-2xl bg-[#141414] border border-[#2A2A2E] p-6 shadow-2xl">
+      <div class="flex items-center gap-3 border-b border-[#2A2A2E] pb-3 mb-5">
+        <svg class="w-5 h-5 text-[#8E8C88]" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path stroke-linecap="round" d="m20 20-3.5-3.5"/></svg>
+        <input id="global-search-input" oninput="renderSearchResults(this.value)" type="text" placeholder="Search hoodies, jackets, trousers, jeans..." class="flex-1 bg-transparent text-[#E8E6E1] text-base focus:outline-none" />
+        <button onclick="closeSearch()" class="text-[#8E8C88] hover:text-white px-2 text-lg" aria-label="Close Search">✕</button>
+      </div>
+      <div id="search-results" class="max-h-80 overflow-y-auto space-y-2"></div>
+    </div>
+  </div>
+
+  <!-- ====================================================================== -->
+  <!-- SLIDE-OVER SHOPPING BAG DRAWER                                         -->
+  <!-- ====================================================================== -->
+  <div id="cart-drawer" class="fixed inset-0 z-50 hidden justify-end">
+    <div class="fixed inset-0 bg-black/75" onclick="closeCartDrawer()"></div>
+    <div class="relative w-full max-w-md bg-[#141414] border-l border-[#2A2A2E] h-full flex flex-col shadow-2xl">
+      <div class="flex items-center justify-between p-6 border-b border-[#2A2A2E]">
+        <h2 class="font-gothic text-xl text-white tracking-wider">Bag (<span id="drawer-cart-count">0</span>)</h2>
+        <button onclick="closeCartDrawer()" class="text-[#E8E6E1] hover:text-white text-lg" aria-label="Close Bag">✕</button>
+      </div>
+      <div id="drawer-cart-items" class="flex-1 overflow-y-auto p-6 space-y-5"></div>
+      <div id="drawer-cart-footer" class="p-6 border-t border-[#2A2A2E] bg-[#0A0A0A] space-y-3"></div>
+    </div>
+  </div>
+
+  <!-- ====================================================================== -->
+  <!-- TOAST NOTIFICATION                                                     -->
+  <!-- ====================================================================== -->
+  <div id="toast" class="fixed bottom-6 right-6 z-50 hidden px-5 py-3.5 text-xs tracking-wide border shadow-2xl transition-all"></div>
+
+  <!-- ====================================================================== -->
+  <!-- APPLICATION JAVASCRIPT (ES6+)                                          -->
+  <!-- ====================================================================== -->
+  <script>
+    // ========================================================================
+    // 1. PRODUCT CATALOG (18 Unique Men's / Unisex Dark Streetwear Pieces)
+    // ========================================================================
+    const PRODUCTS = [
+      // HOODIES (4)
+      {
+        id: 'flt-h1',
+        name: 'Heavyweight Boxy Hoodie',
+        category: 'Hoodies',
+        price: 185,
+        originalPrice: 225,
+        badge: 'SALE',
+        isNew: true,
+        isBestSeller: true,
+        rating: 4.9,
+        reviewCount: 64,
+        stock: 11,
+        sizes: ['S', 'M', 'L', 'XL'],
+        colors: [{ name: 'Obsidian', hex: '#111113' }, { name: 'Washed Charcoal', hex: '#2F2F32' }, { name: 'Ash Grey', hex: '#6E6E72' }],
+        images: [
+          'https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85',
+          'https://images.unsplash.com/photo-1578768079052-aa76e52ff62e?auto=format&fit=crop&w=900&q=85'
+        ],
+        description: 'Cut from 520 GSM organic cotton French terry with dropped shoulders, boxy cropped hem, and a structured double-layer hood.',
+        materials: '100% Organic Cotton (520 GSM). Cold wash inside out. Made in Portugal.'
+      },
+      {
+        id: 'flt-h2',
+        name: 'Acid-Wash Gothic Hoodie',
+        category: 'Hoodies',
+        price: 170,
+        originalPrice: null,
+        badge: 'NEW',
+        isNew: true,
+        isBestSeller: true,
+        rating: 4.8,
+        reviewCount: 47,
+        stock: 16,
+        sizes: ['S', 'M', 'L', 'XL'],
+        colors: [{ name: 'Washed Slate', hex: '#44464A' }, { name: 'Obsidian', hex: '#121214' }],
+        images: [
+          'https://images.unsplash.com/photo-1509942774463-acf339cf87d5?auto=format&fit=crop&w=900&q=85',
+          'https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85'
+        ],
+        description: 'Individually mineral acid-washed for a distinct charcoal patina. No drawstrings for a clean, stark silhouette.',
+        materials: '100% Brushed Heavyweight Cotton (480 GSM). Enzyme washed.'
+      },
+      {
+        id: 'flt-h3',
+        name: 'Distressed Zip-Up Hoodie',
+        category: 'Hoodies',
+        price: 195,
+        originalPrice: 230,
+        badge: 'SALE',
+        isNew: true,
+        isBestSeller: false,
+        rating: 4.9,
+        reviewCount: 38,
+        stock: 9,
+        sizes: ['S', 'M', 'L', 'XL'],
+        colors: [{ name: 'Obsidian', hex: '#0F0F11' }, { name: 'Ash Grey', hex: '#7A7A7E' }],
+        images: [
+          'https://images.unsplash.com/photo-1578768079052-aa76e52ff62e?auto=format&fit=crop&w=900&q=85',
+          'https://images.unsplash.com/photo-1509942774463-acf339cf87d5?auto=format&fit=crop&w=900&q=85'
+        ],
+        description: 'Equipped with a dual-way brushed gunmetal zipper and subtle hand-abraded cuff edges.',
+        materials: '100% Organic Cotton Terry (500 GSM). Oxidized YKK hardware.'
+      },
+      {
+        id: 'flt-h4',
+        name: 'Monogram Embroidered Hoodie',
+        category: 'Hoodies',
+        price: 165,
+        originalPrice: null,
+        badge: 'BESTSELLER',
+        isNew: false,
+        isBestSeller: true,
+        rating: 4.8,
+        reviewCount: 52,
+        stock: 19,
+        sizes: ['S', 'M', 'L', 'XL'],
+        colors: [{ name: 'Obsidian', hex: '#101012' }, { name: 'Charcoal', hex: '#28282B' }],
+        images: [
+          'https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=900&q=85',
+          'https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85'
+        ],
+        description: 'Tonal brushed-silver FLUENTÉ F monogram embroidered on the chest over plush matte black fleece.',
+        materials: '90% Organic Cotton, 10% Recycled Polyester (470 GSM).'
+      },
+
+      // SWEATSHIRTS (4)
+      {
+        id: 'flt-s1',
+        name: 'Distressed Crewneck Sweatshirt',
+        category: 'Sweatshirts',
+        price: 135,
+        originalPrice: null,
+        badge: 'NEW',
+        isNew: true,
+        isBestSeller: false,
+        rating: 4.8,
+        reviewCount: 28,
+        stock: 20,
+        sizes: ['S', 'M', 'L', 'XL'],
+        colors: [{ name: 'Washed Charcoal', hex: '#2D2D30' }, { name: 'Ash Grey', hex: '#7A7A7E' }],
+        images: [
+          'https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=900&q=85',
+          'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=85'
+        ],
+        description: 'Pigment-dyed heavyweight crewneck with thick ribbed collar and sun-faded shoulder seams.',
+        materials: '100% Loopback Cotton Terry (440 GSM).'
+      },
+      {
+        id: 'flt-s2',
+        name: 'Mock-Neck Half-Zip Sweatshirt',
+        category: 'Sweatshirts',
+        price: 145,
+        originalPrice: null,
+        badge: 'NEW',
+        isNew: true,
+        isBestSeller: false,
+        rating: 4.7,
+        reviewCount: 24,
+        stock: 14,
+        sizes: ['S', 'M', 'L', 'XL'],
+        colors: [{ name: 'Obsidian', hex: '#141416' }, { name: 'Bone', hex: '#CECBC4' }],
+        images: [
+          'https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=900&q=85',
+          'https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=900&q=85'
+        ],
+        description: 'Structured mock-neck collar with matte gunmetal quarter-zip for clean monochrome layering.',
+        materials: '95% Organic Cotton, 5% Elastane Rib (450 GSM).'
+      },
+      {
+        id: 'flt-s3',
+        name: 'Heavyweight Thermal Sweatshirt',
+        category: 'Sweatshirts',
+        price: 125,
+        originalPrice: 150,
+        badge: 'SALE',
+        isNew: false,
+        isBestSeller: false,
+        rating: 4.6,
+        reviewCount: 19,
+        stock: 15,
+        sizes: ['S', 'M', 'L', 'XL'],
+        colors: [{ name: 'Slate', hex: '#4A4B4F' }, { name: 'Obsidian', hex: '#111113' }],
+        images: [
+          'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=85',
+          'https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?auto=format&fit=crop&w=900&q=85'
+        ],
+        description: 'Waffle-knit heavyweight thermal sweatshirt with reverse-seam detailing and extended cuffs.',
+        materials: '100% Combed Waffle Cotton (420 GSM).'
+      },
+      {
+        id: 'flt-s4',
+        name: 'Washed Slate Panel Sweatshirt',
+        category: 'Sweatshirts',
+        price: 140,
+        originalPrice: null,
+        badge: 'BESTSELLER',
+        isNew: false,
+        isBestSeller: true,
+        rating: 4.8,
+        reviewCount: 31,
+        stock: 17,
+        sizes: ['S', 'M', 'L', 'XL'],
+        colors: [{ name: 'Slate', hex: '#5E5E62' }, { name: 'Obsidian', hex: '#121214' }],
+        images: [
+          'https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?auto=format&fit=crop&w=900&q=85',
+          'https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=900&q=85'
+        ],
+        description: 'Architectural tonal cut-and-sew paneling across the torso and sleeves creates quiet depth.',
+        materials: '100% Heavyweight Cotton Fleece (460 GSM).'
+      },
+
+      // JACKETS (4)
+      {
+        id: 'flt-j1',
+        name: 'Matte Leather Moto Jacket',
+        category: 'Jackets',
+        price: 540,
+        originalPrice: 640,
+        badge: 'SALE',
+        isNew: true,
+        isBestSeller: true,
+        rating: 5.0,
+        reviewCount: 41,
+        stock: 6,
+        sizes: ['S', 'M', 'L', 'XL'],
+        colors: [{ name: 'Obsidian', hex: '#0D0D0F' }, { name: 'Charcoal', hex: '#28282B' }],
+        images: [
+          'https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&q=85',
+          'https://images.unsplash.com/photo-1520975954732-35dd22299614?auto=format&fit=crop&w=900&q=85'
+        ],
+        description: 'Full-grain matte lambskin leather with asymmetrical oxidized hardware and quilted cupro lining.',
+        materials: '100% Full-Grain Lambskin Leather. Specialist leather clean only.'
+      },
+      {
+        id: 'flt-j2',
+        name: 'Technical Shell Storm Jacket',
+        category: 'Jackets',
+        price: 295,
+        originalPrice: null,
+        badge: 'NEW',
+        isNew: true,
+        isBestSeller: false,
+        rating: 4.8,
+        reviewCount: 27,
+        stock: 13,
+        sizes: ['S', 'M', 'L', 'XL'],
+        colors: [{ name: 'Obsidian', hex: '#111113' }, { name: 'Slate', hex: '#434549' }],
+        images: [
+          'https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=900&q=85',
+          'https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=900&q=85'
+        ],
+        description: 'Weather-sealed 3-layer matte ripstop shell with taped seams and concealed storm hood.',
+        materials: '100% Water-Repellent Technical Nylon Shell.'
+      },
+      {
+        id: 'flt-j3',
+        name: 'Oversized Wool Overcoat',
+        category: 'Jackets',
+        price: 390,
+        originalPrice: null,
+        badge: 'NEW',
+        isNew: true,
+        isBestSeller: true,
+        rating: 4.9,
+        reviewCount: 29,
+        stock: 8,
+        sizes: ['S', 'M', 'L', 'XL'],
+        colors: [{ name: 'Washed Charcoal', hex: '#2A2A2E' }, { name: 'Obsidian', hex: '#101012' }],
+        images: [
+          'https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=900&q=85',
+          'https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=900&q=85'
+        ],
+        description: 'Floor-grazing gothic drape engineered from brushed wool-melton with concealed horn buttons.',
+        materials: '75% Virgin Wool, 25% Polyamide. Satin-viscose lining.'
+      },
+      {
+        id: 'flt-j4',
+        name: 'Cropped Nylon Bomber Jacket',
+        category: 'Jackets',
+        price: 255,
+        originalPrice: 295,
+        badge: 'SALE',
+        isNew: false,
+        isBestSeller: false,
+        rating: 4.7,
+        reviewCount: 22,
+        stock: 14,
+        sizes: ['S', 'M', 'L', 'XL'],
+        colors: [{ name: 'Obsidian', hex: '#121214' }, { name: 'Ash Grey', hex: '#5D5D61' }],
+        images: [
+          'https://images.unsplash.com/photo-1520975954732-35dd22299614?auto=format&fit=crop&w=900&q=85',
+          'https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&q=85'
+        ],
+        description: 'Boxy cropped flight silhouette with ruched sleeves, utility arm pocket, and matte black snaps.',
+        materials: '100% Matte Crinkled Nylon. Lightweight thermal fill.'
+      },
+
+      // TROUSERS (3)
+      {
+        id: 'flt-t1',
+        name: 'Wide-Leg Pleated Trousers',
+        category: 'Trousers',
+        price: 195,
+        originalPrice: null,
+        badge: 'BESTSELLER',
+        isNew: false,
+        isBestSeller: true,
+        rating: 4.9,
+        reviewCount: 39,
+        stock: 14,
+        sizes: ['S', 'M', 'L', 'XL'],
+        colors: [{ name: 'Charcoal', hex: '#262629' }, { name: 'Obsidian', hex: '#0E0E10' }],
+        images: [
+          'https://images.unsplash.com/photo-1506629082955-511b1aa562c8?auto=format&fit=crop&w=900&q=85',
+          'https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=900&q=85'
+        ],
+        description: 'Deep double front pleats create dramatic wide-leg volume that breaks cleanly over boots.',
+        materials: '70% Virgin Wool, 30% Technical Twill.'
+      },
+      {
+        id: 'flt-t2',
+        name: 'Tactical Cargo Trousers',
+        category: 'Trousers',
+        price: 175,
+        originalPrice: 215,
+        badge: 'SALE',
+        isNew: true,
+        isBestSeller: true,
+        rating: 4.8,
+        reviewCount: 44,
+        stock: 17,
+        sizes: ['S', 'M', 'L', 'XL'],
+        colors: [{ name: 'Obsidian', hex: '#121214' }, { name: 'Slate', hex: '#434549' }],
+        images: [
+          'https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=900&q=85',
+          'https://images.unsplash.com/photo-1506629082955-511b1aa562c8?auto=format&fit=crop&w=900&q=85'
+        ],
+        description: 'Heavy brushed cotton ripstop featuring 8 articulated bellows pockets and adjustable ankle toggles.',
+        materials: '100% Heavy Cotton Ripstop.'
+      },
+      {
+        id: 'flt-t3',
+        name: 'Relaxed Tailored Trousers',
+        category: 'Trousers',
+        price: 165,
+        originalPrice: null,
+        badge: null,
+        isNew: false,
+        isBestSeller: false,
+        rating: 4.7,
+        reviewCount: 21,
+        stock: 21,
+        sizes: ['S', 'M', 'L', 'XL'],
+        colors: [{ name: 'Ash Grey', hex: '#5E5E62' }, { name: 'Charcoal', hex: '#2D2D30' }],
+        images: [
+          'https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=900&q=85',
+          'https://images.unsplash.com/photo-1506629082955-511b1aa562c8?auto=format&fit=crop&w=900&q=85'
+        ],
+        description: 'Straight-leg tailored trousers designed with an internal drawstring waist and crisp pressed crease.',
+        materials: '65% Wool Blend, 35% Viscose.'
+      },
+
+      // JEANS (3)
+      {
+        id: 'flt-d1',
+        name: 'Washed Charcoal Raw Denim',
+        category: 'Jeans',
+        price: 210,
+        originalPrice: null,
+        badge: 'BESTSELLER',
+        isNew: true,
+        isBestSeller: true,
+        rating: 4.9,
+        reviewCount: 51,
+        stock: 12,
+        sizes: ['S', 'M', 'L', 'XL'],
+        colors: [{ name: 'Obsidian', hex: '#101012' }, { name: 'Slate', hex: '#3D3F43' }],
+        images: [
+          'https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=900&q=85',
+          'https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=900&q=85'
+        ],
+        description: 'Cut generously through the thigh from unwashed 14.5oz sulfur-dyed charcoal selvedge denim.',
+        materials: '100% Selvedge Cotton Denim (14.5oz).'
+      },
+      {
+        id: 'flt-d2',
+        name: 'Stacked Black Flare Jeans',
+        category: 'Jeans',
+        price: 195,
+        originalPrice: 235,
+        badge: 'SALE',
+        isNew: false,
+        isBestSeller: true,
+        rating: 4.8,
+        reviewCount: 34,
+        stock: 10,
+        sizes: ['S', 'M', 'L', 'XL'],
+        colors: [{ name: 'Charcoal', hex: '#28282B' }, { name: 'Obsidian', hex: '#111112' }],
+        images: [
+          'https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=900&q=85',
+          'https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=900&q=85'
+        ],
+        description: 'Elongated 36-inch inseam engineered to stack cleanly above chunky footwear with a subtle flare.',
+        materials: '98% Cotton, 2% Elastane Comfort Denim.'
+      },
+      {
+        id: 'flt-d3',
+        name: 'Distressed Carpenter Jeans',
+        category: 'Jeans',
+        price: 190,
+        originalPrice: null,
+        badge: null,
+        isNew: false,
+        isBestSeller: false,
+        rating: 4.7,
+        reviewCount: 26,
+        stock: 16,
+        sizes: ['S', 'M', 'L', 'XL'],
+        colors: [{ name: 'Slate', hex: '#46484C' }, { name: 'Ash Grey', hex: '#68686C' }],
+        images: [
+          'https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=900&q=85',
+          'https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=900&q=85'
+        ],
+        description: 'Double-knee utility carpenter silhouette with matte pewter rivets and hand-sanded abrasions.',
+        materials: '100% Heavyweight Slate-Dyed Denim (13.5oz).'
+      }
+    ];
+
+    // ========================================================================
+    // 2. APPLICATION STATE & LOCALSTORAGE PERSISTENCE
+    // ========================================================================
+    const loadJSON = (key, fallback) => {
+      try {
+        const val = localStorage.getItem(key);
+        return val ? JSON.parse(val) : fallback;
+      } catch {
+        return fallback;
+      }
+    };
+
+    const state = {
+      view: 'home',
+      selectedProductId: PRODUCTS[0].id,
+      shopFilter: {
+        category: 'All',
+        size: '',
+        maxPrice: 600,
+        search: '',
+        sort: 'bestseller'
+      },
+      pdp: {
+        activeImg: 0,
+        size: '',
+        color: '',
+        qty: 1,
+        sizeError: false
+      },
+      cart: loadJSON('fluente_html_cart', []),
+      wishlist: loadJSON('fluente_html_wishlist', []),
+      orders: loadJSON('fluente_html_orders', []),
+      demoUser: loadJSON('fluente_html_user', null),
+      promo: null,
+      lastOrder: null
+    };
+
+    const saveState = () => {
+      try {
+        localStorage.setItem('fluente_html_cart', JSON.stringify(state.cart));
+        localStorage.setItem('fluente_html_wishlist', JSON.stringify(state.wishlist));
+        localStorage.setItem('fluente_html_orders', JSON.stringify(state.orders));
+        localStorage.setItem('fluente_html_user', JSON.stringify(state.demoUser));
+      } catch {}
+    };
+
+    const formatPrice = (n) => `$${Number(n).toFixed(0)}`;
+
+    const getCartMetrics = () => {
+      const count = state.cart.reduce((s, i) => s + i.qty, 0);
+      const subtotal = state.cart.reduce((s, i) => s + i.price * i.qty, 0);
+      const discount = state.promo === 'FLUENTE10' ? subtotal * 0.1 : 0;
+      const shipping = subtotal === 0 ? 0 : (subtotal - discount >= 200 ? 0 : 15);
+      const total = Math.max(0, subtotal - discount + shipping);
+      return { count, subtotal, discount, shipping, total };
+    };
+
+    // Announcement rotator
+    const announcements = [
+      'Complimentary Worldwide Shipping on Orders Over $200 · Use Code <strong class="text-white">FLUENTE10</strong> for 10% Off',
+      'Collection 04 Live — Heavyweight 520 GSM Hoodies & Raw Selvedge Denim',
+      'Limited Archive Restock · Matte Leather Moto Jacket Available Now'
+    ];
+    let announceIdx = 0;
+    setInterval(() => {
+      announceIdx = (announceIdx + 1) % announcements.length;
+      const el = document.getElementById('announcement-text');
+      if (el) el.innerHTML = announcements[announceIdx];
+    }, 5000);
+
+    // Toast Helper
+    let toastTimer;
+    function showToast(msg, type = 'info') {
+      const el = document.getElementById('toast');
+      if (!el) return;
+      el.textContent = msg;
+      el.className = `fixed bottom-6 right-6 z-50 px-5 py-3.5 text-xs tracking-wide border shadow-2xl ${
+        type === 'error'
+          ? 'bg-red-950 border-red-700 text-red-100'
+          : 'bg-[#1C1C1E] border-[#C4C2BE] text-white'
+      }`;
+      el.classList.remove('hidden');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.add('hidden'), 3000);
+    }
+
+    // Update header badges
+    function updateBadges() {
+      const { count } = getCartMetrics();
+      const cartBadge = document.getElementById('cart-badge');
+      const wishBadge = document.getElementById('wishlist-badge');
+      if (cartBadge) {
+        cartBadge.textContent = count;
+        cartBadge.classList.toggle('hidden', count === 0);
+      }
+      if (wishBadge) {
+        wishBadge.textContent = state.wishlist.length;
+        wishBadge.classList.toggle('hidden', state.wishlist.length === 0);
+      }
+    }
+
+    // Navigation
+    function navigate(view, opts = {}) {
+      state.view = view;
+      if (opts.category !== undefined) state.shopFilter.category = opts.category;
+      if (opts.productId) {
+        state.selectedProductId = opts.productId;
+        const p = PRODUCTS.find(x => x.id === opts.productId) || PRODUCTS[0];
+        state.pdp = { activeImg: 0, size: '', color: p.colors[0].name, qty: 1, sizeError: false };
+      }
+      closeCartDrawer();
+      closeSearch();
+      render();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // Cart Actions
+    function addToCart(productId, size, color, qty = 1, openDrawer = true) {
+      const p = PRODUCTS.find(x => x.id === productId);
+      if (!p) return;
+      const chosenSize = size || 'L';
+      const chosenColor = color || p.colors[0].name;
+      const id = `${p.id}-${chosenSize}-${chosenColor}`;
+      const existing = state.cart.find(i => i.id === id);
+      if (existing) {
+        existing.qty += qty;
+      } else {
+        state.cart.push({
+          id,
+          productId: p.id,
+          name: p.name,
+          price: p.price,
+          image: p.images[0],
+          size: chosenSize,
+          color: chosenColor,
+          qty
+        });
+      }
+      saveState();
+      updateBadges();
+      showToast(`Added ${p.name} (${chosenSize}) to bag`);
+      if (openDrawer) openCartDrawer();
+      if (state.view === 'cart') render();
+    }
+
+    function updateCartQty(itemId, delta) {
+      const idx = state.cart.findIndex(i => i.id === itemId);
+      if (idx === -1) return;
+      state.cart[idx].qty += delta;
+      if (state.cart[idx].qty <= 0) state.cart.splice(idx, 1);
+      saveState();
+      updateBadges();
+      renderCartDrawer();
+      if (state.view === 'cart' || state.view === 'checkout') render();
+    }
+
+    function removeFromCart(itemId) {
+      state.cart = state.cart.filter(i => i.id !== itemId);
+      saveState();
+      updateBadges();
+      renderCartDrawer();
+      if (state.view === 'cart' || state.view === 'checkout') render();
+      showToast('Removed from bag');
+    }
+
+    function toggleWishlist(productId) {
+      const idx = state.wishlist.indexOf(productId);
+      if (idx > -1) {
+        state.wishlist.splice(idx, 1);
+        showToast('Removed from wishlist');
+      } else {
+        state.wishlist.push(productId);
+        showToast('Saved to wishlist');
+      }
+      saveState();
+      updateBadges();
+      render();
+    }
+
+    // Drawer & Modals
+    function openMobileMenu() { document.getElementById('mobile-menu').classList.remove('hidden'); }
+    function closeMobileMenu() { document.getElementById('mobile-menu').classList.add('hidden'); }
+
+    function openSearch() {
+      document.getElementById('search-overlay').classList.remove('hidden');
+      const input = document.getElementById('global-search-input');
+      if (input) { input.value = ''; input.focus(); }
+      renderSearchResults('');
+    }
+    function closeSearch() { document.getElementById('search-overlay').classList.add('hidden'); }
+
+    function renderSearchResults(q) {
+      const box = document.getElementById('search-results');
+      if (!box) return;
+      const term = (q || '').toLowerCase();
+      const matches = PRODUCTS.filter(p =>
+        !term || p.name.toLowerCase().includes(term) || p.category.toLowerCase().includes(term)
+      ).slice(0, 6);
+      if (!matches.length) {
+        box.innerHTML = `<p class="text-sm text-[#8E8C88] py-4 text-center">No pieces matching "${q}".</p>`;
+        return;
+      }
+      box.innerHTML = matches.map(p => `
+        <button onclick="navigate('product', { productId: '${p.id}' })" class="w-full flex items-center gap-4 p-2 hover:bg-[#1C1C1E] text-left transition-colors">
+          <img src="${p.images[0]}" alt="${p.name}" class="w-12 h-16 object-cover bg-[#0A0A0A] grayscale-[30%]" />
+          <div class="flex-1 min-w-0">
+            <p class="text-sm font-medium text-[#E8E6E1] truncate">${p.name}</p>
+            <p class="text-xs text-[#8E8C88]">${p.category} · ${formatPrice(p.price)}</p>
+          </div>
+        </button>
+      `).join('');
+    }
+
+    function openCartDrawer() {
+      renderCartDrawer();
+      const d = document.getElementById('cart-drawer');
+      d.classList.remove('hidden');
+      d.classList.add('flex');
+    }
+    function closeCartDrawer() {
+      const d = document.getElementById('cart-drawer');
+      d.classList.add('hidden');
+      d.classList.remove('flex');
+    }
+
+    function renderCartDrawer() {
+      const { count, subtotal } = getCartMetrics();
+      document.getElementById('drawer-cart-count').textContent = count;
+      const itemsEl = document.getElementById('drawer-cart-items');
+      const footerEl = document.getElementById('drawer-cart-footer');
+      if (state.cart.length === 0) {
+        itemsEl.innerHTML = `<div class="text-center py-16"><p class="text-sm text-[#8E8C88] mb-5">Your shopping bag is empty.</p><button onclick="closeCartDrawer(); navigate('shop', { category: 'All' });" class="px-6 py-3 bg-[#E8E6E1] text-[#0A0A0A] text-[10px] tracking-[0.2em] uppercase font-semibold">Explore Archive</button></div>`;
+        footerEl.innerHTML = '';
+        return;
+      }
+      itemsEl.innerHTML = state.cart.map(item => `
+        <div class="flex gap-4 border-b border-[#2A2A2E] pb-4">
+          <img src="${item.image}" alt="${item.name}" class="w-20 h-24 object-cover bg-[#0A0A0A] shrink-0" />
+          <div class="flex-1 min-w-0">
+            <p class="text-sm font-medium text-white truncate">${item.name}</p>
+            <p class="text-xs text-[#8E8C88] mt-0.5">${item.size} · ${item.color}</p>
+            <div class="flex items-center justify-between mt-3">
+              <div class="flex items-center border border-[#2A2A2E] bg-[#0A0A0A]">
+                <button onclick="updateCartQty('${item.id}', -1)" class="px-2.5 py-1 text-xs hover:bg-[#1C1C1E]">−</button>
+                <span class="px-2 text-xs">${item.qty}</span>
+                <button onclick="updateCartQty('${item.id}', 1)" class="px-2.5 py-1 text-xs hover:bg-[#1C1C1E]">+</button>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="text-xs font-semibold text-white">${formatPrice(item.price * item.qty)}</span>
+                <button onclick="removeFromCart('${item.id}')" class="text-[#8E8C88] hover:text-red-400 text-xs">✕</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      `).join('');
+      footerEl.innerHTML = `
+        <div class="flex justify-between text-sm font-semibold text-white mb-2">
+          <span>Subtotal</span><span>${formatPrice(subtotal)}</span>
+        </div>
+        <button onclick="navigate('checkout')" class="w-full py-3.5 bg-[#E8E6E1] text-[#0A0A0A] text-[11px] tracking-[0.22em] uppercase font-semibold hover:bg-white transition-colors">Checkout Now</button>
+        <button onclick="navigate('cart')" class="w-full py-3 border border-[#2A2A2E] text-[#E8E6E1] text-[11px] tracking-[0.2em] uppercase font-semibold hover:border-[#C4C2BE] transition-colors">View Full Bag</button>
+      `;
+    }
+
+    // ========================================================================
+    // 3. SHARED PRODUCT CARD HTML
+    // ========================================================================
+    function productCardHTML(p) {
+      const saved = state.wishlist.includes(p.id);
+      return `
+        <div class="product-card group flex flex-col">
+          <div class="product-img-wrap relative aspect-[3/4] w-full overflow-hidden bg-[#141414] border border-[#2A2A2E] mb-3.5">
+            <button onclick="navigate('product', { productId: '${p.id}' })" class="w-full h-full block focus:outline-none">
+              <img src="${p.images[0]}" alt="${p.name}" loading="lazy" class="w-full h-full object-cover grayscale-[35%] contrast-[1.05]" />
+            </button>
+            ${p.badge ? `<span class="absolute top-3 left-3 text-[10px] tracking-[0.2em] uppercase px-2.5 py-1 font-semibold border ${p.badge === 'SALE' ? 'bg-[#E8E6E1] text-[#0A0A0A] border-[#E8E6E1]' : 'bg-[#0A0A0A]/90 text-[#E8E6E1] border-[#3A3A3E]'}">${p.badge}</span>` : ''}
+            <button onclick="toggleWishlist('${p.id}')" aria-label="Toggle wishlist" class="absolute top-3 right-3 w-8 h-8 rounded-full bg-[#0A0A0A]/80 border border-[#2A2A2E] flex items-center justify-center text-[#E8E6E1] hover:bg-[#E8E6E1] hover:text-[#0A0A0A] transition-colors">
+              ${saved ? '♥' : '♡'}
+            </button>
+            <div class="absolute inset-x-3 bottom-3 translate-y-2 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-300">
+              <button onclick="addToCart('${p.id}', 'L', '${p.colors[0].name}', 1, true)" class="w-full py-2.5 bg-[#E8E6E1] text-[#0A0A0A] text-[10px] tracking-[0.22em] uppercase font-semibold hover:bg-white transition-colors">
+                Quick Add
+              </button>
+            </div>
+          </div>
+          <div class="flex items-center gap-1.5 mb-1.5">
+            ${p.colors.map(c => `<span title="${c.name}" class="w-2.5 h-2.5 rounded-full border border-[#444448]" style="background:${c.hex}"></span>`).join('')}
+          </div>
+          <button onclick="navigate('product', { productId: '${p.id}' })" class="text-left">
+            <p class="text-[10px] tracking-[0.18em] uppercase text-[#8E8C88] mb-0.5">${p.category}</p>
+            <h3 class="text-sm font-medium text-[#E8E6E1] group-hover:text-white truncate">${p.name}</h3>
+          </button>
+          <div class="flex items-center gap-2 mt-1">
+            <span class="text-sm font-semibold text-white">${formatPrice(p.price)}</span>
+            ${p.originalPrice ? `<span class="text-xs text-[#8E8C88] line-through">${formatPrice(p.originalPrice)}</span>` : ''}
+          </div>
+        </div>
+      `;
+    }
+
+    // ========================================================================
+    // 4. VIEW RENDERERS
+    // ========================================================================
+    function viewHome() {
+      const newArrivals = PRODUCTS.filter(p => p.isNew).slice(0, 8);
+      const bestSellers = PRODUCTS.filter(p => p.isBestSeller).slice(0, 4);
+      return `
+        <div class="animate-view">
+          <!-- HERO -->
+          <section class="relative w-full h-[84vh] min-h-[560px] max-h-[860px] bg-[#0A0A0A] overflow-hidden border-b border-[#2A2A2E]">
+            <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=1800&q=85" alt="FLUENTÉ Dark Gothic Streetwear" class="w-full h-full object-cover opacity-45 grayscale contrast-125" />
+            <div class="absolute inset-0 bg-gradient-to-t from-[#0A0A0A] via-[#0A0A0A]/40 to-transparent"></div>
+            <div class="absolute inset-0 flex flex-col justify-end md:justify-center px-6 md:px-14 lg:px-24 pb-16 md:pb-0">
+              <div class="max-w-3xl">
+                <div class="flex items-center gap-3 mb-5">
+                  <span class="h-px w-10 bg-[#C4C2BE]"></span>
+                  <span class="text-[11px] tracking-[0.32em] uppercase text-[#C4C2BE]">Collection 04 // Monochrome Archive</span>
+                </div>
+                <h1 class="font-gothic text-5xl sm:text-6xl lg:text-7xl xl:text-8xl text-white leading-[1.03] tracking-wider mb-6">
+                  SHADOWS OF <br/><span class="text-[#8E8C88]">ELEGANCE.</span>
+                </h1>
+                <p class="text-[#8E8C88] text-sm sm:text-base max-w-md leading-relaxed font-light mb-9">
+                  Heavyweight fleece, distressed selvedge denim, and matte leather outerwear forged in obsidian, charcoal, and ash grey.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                  <button onclick="navigate('shop', { category: 'Hoodies' })" class="px-8 py-4 bg-[#E8E6E1] text-[#0A0A0A] text-[11px] tracking-[0.24em] uppercase font-semibold hover:bg-white transition-colors">Shop Hoodies</button>
+                  <button onclick="navigate('shop', { category: 'Jackets' })" class="px-8 py-4 border border-[#C4C2BE] text-[#E8E6E1] text-[11px] tracking-[0.24em] uppercase font-semibold hover:bg-[#E8E6E1] hover:text-[#0A0A0A] transition-colors">Shop Jackets</button>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- FEATURED CATEGORIES (5 Categories) -->
+          <section class="max-w-[1440px] mx-auto px-6 md:px-12 py-20">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+              <div>
+                <p class="text-[11px] tracking-[0.28em] uppercase text-[#8E8C88] mb-2">Core Uniform</p>
+                <h2 class="font-gothic text-3xl md:text-4xl text-white tracking-wider">Categories</h2>
+              </div>
+              <button onclick="navigate('shop', { category: 'All' })" class="text-xs tracking-[0.2em] uppercase text-[#E8E6E1] border-b border-[#C4C2BE] pb-1 self-start md:self-auto">View Full Archive →</button>
+            </div>
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
+              ${[
+                { name: 'Hoodies', img: 'https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=700&q=85' },
+                { name: 'Sweatshirts', img: 'https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=700&q=85' },
+                { name: 'Jackets', img: 'https://images.unsplash.com/photo-1520975954732-35dd22299614?auto=format&fit=crop&w=700&q=85' },
+                { name: 'Trousers', img: 'https://images.unsplash.com/photo-1506629082955-511b1aa562c8?auto=format&fit=crop&w=700&q=85' },
+                { name: 'Jeans', img: 'https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=700&q=85' }
+              ].map(c => `
+                <button onclick="navigate('shop', { category: '${c.name}' })" class="group relative aspect-[3/4] overflow-hidden bg-[#141414] border border-[#2A2A2E] text-left">
+                  <img src="${c.img}" alt="${c.name}" class="w-full h-full object-cover opacity-70 grayscale contrast-110 group-hover:scale-105 group-hover:opacity-90 transition-all duration-700" />
+                  <div class="absolute inset-0 bg-gradient-to-t from-[#0A0A0A] via-transparent to-transparent"></div>
+                  <div class="absolute bottom-5 left-4 right-4 flex items-center justify-between text-white">
+                    <span class="font-gothic text-lg tracking-wider">${c.name}</span>
+                    <span>→</span>
+                  </div>
+                </button>
+              `).join('')}
+            </div>
+          </section>
+
+          <!-- NEW ARRIVALS -->
+          <section class="max-w-[1440px] mx-auto px-6 md:px-12 pb-24">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4 border-t border-[#2A2A2E] pt-16">
+              <div>
+                <p class="text-[11px] tracking-[0.28em] uppercase text-[#8E8C88] mb-2">Latest Drops</p>
+                <h2 class="font-gothic text-3xl md:text-4xl text-white tracking-wider">New Arrivals</h2>
+              </div>
+              <button onclick="navigate('shop', { category: 'New Arrivals' })" class="text-xs tracking-[0.2em] uppercase text-[#E8E6E1] border-b border-[#C4C2BE] pb-1 self-start md:self-auto">Shop All New Arrivals</button>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-x-5 gap-y-10">
+              ${newArrivals.map(productCardHTML).join('')}
+            </div>
+          </section>
+
+          <!-- EDITORIAL CAMPAIGN BANNER -->
+          <section class="bg-[#141414] border-y border-[#2A2A2E] py-20 px-6 md:px-12">
+            <div class="max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+              <div class="lg:col-span-6 space-y-6">
+                <p class="text-[11px] tracking-[0.3em] uppercase text-[#8E8C88]">Campaign 2026</p>
+                <h2 class="font-gothic text-4xl sm:text-5xl text-white tracking-wider leading-tight">OBSIDIAN <span class="text-[#8E8C88]">SILHOUETTES</span></h2>
+                <p class="text-sm sm:text-base text-[#8E8C88] leading-relaxed max-w-lg">
+                  Engineered for stark contrast and enduring weight. Every distressed seam, oxidized zipper, and pigment-dyed surface is crafted to age with quiet authority.
+                </p>
+                <button onclick="navigate('shop', { category: 'All' })" class="px-8 py-4 bg-[#E8E6E1] text-[#0A0A0A] text-[11px] tracking-[0.22em] uppercase font-semibold hover:bg-white transition-colors">Explore the Archive</button>
+              </div>
+              <div class="lg:col-span-6 grid grid-cols-12 gap-4">
+                <div class="col-span-7 aspect-[3/4] overflow-hidden border border-[#2A2A2E]">
+                  <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=900&q=85" alt="Editorial" class="w-full h-full object-cover grayscale contrast-115" />
+                </div>
+                <div class="col-span-5 aspect-[3/4] overflow-hidden mt-8 border border-[#2A2A2E]">
+                  <img src="https://images.unsplash.com/photo-1578768079052-aa76e52ff62e?auto=format&fit=crop&w=700&q=85" alt="Editorial 2" class="w-full h-full object-cover grayscale contrast-115" />
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- BEST SELLERS -->
+          <section class="max-w-[1440px] mx-auto px-6 md:px-12 py-24">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+              <div>
+                <p class="text-[11px] tracking-[0.28em] uppercase text-[#8E8C88] mb-2">Most Worn</p>
+                <h2 class="font-gothic text-3xl md:text-4xl text-white tracking-wider">Best Sellers</h2>
+              </div>
+            </div>
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-x-5 gap-y-10">
+              ${bestSellers.map(productCardHTML).join('')}
+            </div>
+          </section>
+
+          <!-- CUSTOMER REVIEWS -->
+          <section class="max-w-[1440px] mx-auto px-6 md:px-12 pb-24 border-t border-[#2A2A2E] pt-20">
+            <div class="text-center mb-14">
+              <p class="text-[11px] tracking-[0.28em] uppercase text-[#8E8C88] mb-2">Community</p>
+              <h2 class="font-gothic text-3xl md:text-4xl text-white tracking-wider">Verified Reviews</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+              ${[
+                { name: 'Darius K.', loc: 'Berlin', text: 'The 520 GSM boxy hoodie feels indestructible. Best dark streetwear fit I have owned.' },
+                { name: 'Arman S.', loc: 'Islamabad', text: 'Strictly heavy charcoal tones, raw denim, and clean silhouettes with zero loud logos.' },
+                { name: 'Viktor R.', loc: 'London', text: 'The matte leather moto jacket and stacked black jeans pair together effortlessly.' }
+              ].map(r => `
+                <div class="bg-[#141414] border border-[#2A2A2E] p-8">
+                  <div class="text-[#C4C2BE] tracking-widest text-xs mb-4">★★★★★</div>
+                  <p class="font-editorial text-xl italic text-[#E8E6E1] leading-relaxed mb-6">“${r.text}”</p>
+                  <p class="text-xs font-semibold uppercase tracking-[0.14em] text-white">${r.name}</p>
+                  <p class="text-[11px] text-[#8E8C88]">${r.loc}</p>
+                </div>
+              `).join('')}
+            </div>
+          </section>
+
+          <!-- NEWSLETTER -->
+          <section class="bg-[#141414] border-t border-[#2A2A2E] py-20 px-6 text-center">
+            <div class="max-w-xl mx-auto">
+              <h2 class="font-gothic text-3xl text-white tracking-wider mb-3">Enter the Inner Circle</h2>
+              <p class="text-sm text-[#8E8C88] mb-8">Use code <strong class="text-white">FLUENTE10</strong> for 10% off your first order.</p>
+              <form onsubmit="handleHomeNewsletter(event)" class="flex flex-col sm:flex-row gap-3">
+                <input id="home-nl-email" type="email" placeholder="Enter your email address" class="flex-1 px-4 py-3.5 bg-[#0A0A0A] border border-[#2A2A2E] text-white text-sm focus:outline-none focus:border-[#C4C2BE]" />
+                <button type="submit" class="px-8 py-3.5 bg-[#E8E6E1] text-[#0A0A0A] text-[11px] tracking-[0.22em] uppercase font-semibold hover:bg-white transition-colors">Subscribe</button>
+              </form>
+              <p id="home-nl-msg" class="mt-3 text-xs hidden"></p>
+            </div>
+          </section>
+        </div>
+      `;
+    }
+
+    function viewShop() {
+      const f = state.shopFilter;
+      let list = [...PRODUCTS];
+      if (f.category === 'New Arrivals') list = list.filter(p => p.isNew);
+      else if (f.category !== 'All') list = list.filter(p => p.category === f.category);
+      if (f.size) list = list.filter(p => p.sizes.includes(f.size));
+      list = list.filter(p => p.price <= f.maxPrice);
+      if (f.search.trim()) {
+        const q = f.search.toLowerCase();
+        list = list.filter(p => p.name.toLowerCase().includes(q) || p.category.toLowerCase().includes(q));
+      }
+      if (f.sort === 'price-asc') list.sort((a, b) => a.price - b.price);
+      else if (f.sort === 'price-desc') list.sort((a, b) => b.price - a.price);
+      else if (f.sort === 'newest') list.sort((a, b) => Number(b.isNew) - Number(a.isNew));
+      else list.sort((a, b) => Number(b.isBestSeller) - Number(a.isBestSeller));
+
+      return `
+        <div class="max-w-[1440px] mx-auto px-6 md:px-12 py-12 animate-view">
+          <div class="border-b border-[#2A2A2E] pb-6 mb-8 flex flex-col md:flex-row md:items-end justify-between gap-4">
+            <div>
+              <p class="text-[11px] tracking-[0.28em] uppercase text-[#8E8C88] mb-1">FLUENTÉ Archive</p>
+              <h1 class="font-gothic text-3xl md:text-5xl text-white tracking-wider">${f.category === 'All' ? 'All Apparel' : f.category}</h1>
+            </div>
+            <p class="text-xs tracking-[0.16em] uppercase text-[#8E8C88]">${list.length} pieces</p>
+          </div>
+
+          <div class="flex flex-col lg:flex-row gap-10">
+            <!-- Filters Sidebar -->
+            <aside class="lg:w-64 shrink-0 space-y-7">
+              <div>
+                <h4 class="text-[11px] tracking-[0.2em] uppercase text-white font-semibold mb-3">Search</h4>
+                <input type="text" value="${f.search}" oninput="state.shopFilter.search=this.value; render();" placeholder="Filter by keyword..." class="w-full px-3 py-2.5 bg-[#141414] border border-[#2A2A2E] text-white text-xs focus:outline-none focus:border-[#C4C2BE]" />
+              </div>
+              <div class="border-t border-[#2A2A2E] pt-5">
+                <h4 class="text-[11px] tracking-[0.2em] uppercase text-white font-semibold mb-3">Category</h4>
+                <div class="flex flex-col gap-2">
+                  ${['All', 'Hoodies', 'Sweatshirts', 'Jackets', 'Trousers', 'Jeans', 'New Arrivals'].map(c => `
+                    <button onclick="state.shopFilter.category='${c}'; render();" class="text-left text-sm ${f.category === c ? 'text-white font-semibold' : 'text-[#8E8C88] hover:text-white'}">${c}</button>
+                  `).join('')}
+                </div>
+              </div>
+              <div class="border-t border-[#2A2A2E] pt-5">
+                <h4 class="text-[11px] tracking-[0.2em] uppercase text-white font-semibold mb-3">Size</h4>
+                <div class="flex flex-wrap gap-2">
+                  ${['S', 'M', 'L', 'XL'].map(s => `
+                    <button onclick="state.shopFilter.size=state.shopFilter.size==='${s}'?'':'${s}'; render();" class="px-3 py-1.5 text-xs border ${f.size === s ? 'bg-[#E8E6E1] text-[#0A0A0A] border-[#E8E6E1] font-semibold' : 'bg-[#141414] text-[#E8E6E1] border-[#2A2A2E]'}">${s}</button>
+                  `).join('')}
+                </div>
+              </div>
+              <div class="border-t border-[#2A2A2E] pt-5">
+                <div class="flex justify-between text-[11px] uppercase mb-2"><span class="text-white font-semibold">Max Price</span><span class="text-[#C4C2BE]">${formatPrice(f.maxPrice)}</span></div>
+                <input type="range" min="100" max="600" step="10" value="${f.maxPrice}" oninput="state.shopFilter.maxPrice=Number(this.value); render();" class="w-full" />
+              </div>
+              <button onclick="state.shopFilter={category:'All',size:'',maxPrice:600,search:'',sort:'bestseller'}; render();" class="w-full py-2.5 border border-[#C4C2BE] text-[#E8E6E1] text-[10px] tracking-[0.2em] uppercase font-semibold hover:bg-[#E8E6E1] hover:text-[#0A0A0A] transition-colors">Clear Filters</button>
+            </aside>
+
+            <!-- Product Grid -->
+            <div class="flex-1">
+              <div class="flex justify-end mb-6">
+                <select onchange="state.shopFilter.sort=this.value; render();" class="px-3.5 py-2 bg-[#141414] border border-[#2A2A2E] text-[#E8E6E1] text-xs focus:outline-none">
+                  <option value="bestseller" ${f.sort === 'bestseller' ? 'selected' : ''}>Best Sellers</option>
+                  <option value="newest" ${f.sort === 'newest' ? 'selected' : ''}>Newest</option>
+                  <option value="price-asc" ${f.sort === 'price-asc' ? 'selected' : ''}>Price: Low to High</option>
+                  <option value="price-desc" ${f.sort === 'price-desc' ? 'selected' : ''}>Price: High to Low</option>
+                </select>
+              </div>
+              ${list.length === 0
+                ? `<div class="py-20 text-center bg-[#141414] border border-[#2A2A2E]"><p class="font-gothic text-2xl text-white mb-2">No pieces found</p><p class="text-sm text-[#8E8C88]">Adjust your filters to view the archive.</p></div>`
+                : `<div class="grid grid-cols-2 md:grid-cols-3 gap-x-5 gap-y-10">${list.map(productCardHTML).join('')}</div>`
+              }
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function viewProduct() {
+      const p = PRODUCTS.find(x => x.id === state.selectedProductId) || PRODUCTS[0];
+      const related = PRODUCTS.filter(x => x.category === p.category && x.id !== p.id).slice(0, 4);
+      const saved = state.wishlist.includes(p.id);
+      return `
+        <div class="max-w-[1440px] mx-auto px-6 md:px-12 py-12 animate-view">
+          <div class="text-[11px] tracking-[0.16em] uppercase text-[#8E8C88] mb-8">
+            <button onclick="navigate('home')" class="hover:text-white">Home</button> /
+            <button onclick="navigate('shop', { category: '${p.category}' })" class="hover:text-white">${p.category}</button> /
+            <span class="text-[#E8E6E1]">${p.name}</span>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+            <!-- Gallery -->
+            <div class="lg:col-span-7 flex flex-col-reverse sm:flex-row gap-4">
+              <div class="flex sm:flex-col gap-3 sm:w-20 shrink-0">
+                ${p.images.map((img, i) => `
+                  <button onclick="state.pdp.activeImg=${i}; render();" class="aspect-[3/4] w-16 sm:w-full overflow-hidden border-2 ${state.pdp.activeImg === i ? 'border-[#E8E6E1]' : 'border-[#2A2A2E] opacity-55'}">
+                    <img src="${img}" alt="" class="w-full h-full object-cover grayscale-[25%]" />
+                  </button>
+                `).join('')}
+              </div>
+              <div class="flex-1 aspect-[3/4] bg-[#141414] border border-[#2A2A2E] overflow-hidden">
+                <img src="${p.images[state.pdp.activeImg] || p.images[0]}" alt="${p.name}" class="w-full h-full object-cover grayscale-[20%]" />
+              </div>
+            </div>
+
+            <!-- Info -->
+            <div class="lg:col-span-5">
+              <p class="text-[11px] tracking-[0.25em] uppercase text-[#8E8C88] mb-2">${p.category} · ${p.stock} in stock</p>
+              <h1 class="font-gothic text-3xl sm:text-4xl text-white tracking-wide mb-4">${p.name}</h1>
+              <div class="flex items-center gap-4 mb-6">
+                <span class="text-2xl font-semibold text-white">${formatPrice(p.price)}</span>
+                ${p.originalPrice ? `<span class="text-base text-[#8E8C88] line-through">${formatPrice(p.originalPrice)}</span>` : ''}
+                <span class="text-xs text-[#C4C2BE]">★ ${p.rating} (${p.reviewCount})</span>
+              </div>
+              <p class="text-sm text-[#8E8C88] leading-relaxed mb-8">${p.description}</p>
+
+              <div class="mb-6">
+                <p class="text-[11px] uppercase tracking-[0.18em] text-white font-semibold mb-3">Color: <span class="text-[#8E8C88] font-normal">${state.pdp.color}</span></p>
+                <div class="flex gap-3">
+                  ${p.colors.map(c => `
+                    <button onclick="state.pdp.color='${c.name}'; render();" class="w-8 h-8 rounded-full border-2 p-0.5 ${state.pdp.color === c.name ? 'border-[#E8E6E1]' : 'border-transparent'}">
+                      <span class="block w-full h-full rounded-full border border-[#444448]" style="background:${c.hex}"></span>
+                    </button>
+                  `).join('')}
+                </div>
+              </div>
+
+              <div class="mb-6">
+                <div class="flex items-center justify-between mb-3">
+                  <p class="text-[11px] uppercase tracking-[0.18em] text-white font-semibold">Select Size *</p>
+                  ${state.pdp.sizeError ? `<span class="text-xs text-red-400">Please select a size first</span>` : ''}
+                </div>
+                <div class="flex flex-wrap gap-2.5">
+                  ${p.sizes.map(s => `
+                    <button onclick="state.pdp.size='${s}'; state.pdp.sizeError=false; render();" class="min-w-[54px] px-4 py-3 text-xs border ${state.pdp.size === s ? 'bg-[#E8E6E1] text-[#0A0A0A] border-[#E8E6E1] font-semibold' : state.pdp.sizeError ? 'border-red-500 bg-[#141414] text-white' : 'border-[#2A2A2E] bg-[#141414] text-[#E8E6E1]'}">${s}</button>
+                  `).join('')}
+                </div>
+              </div>
+
+              <div class="flex items-center gap-3 mb-4">
+                <div class="flex items-center border border-[#2A2A2E] bg-[#141414]">
+                  <button onclick="state.pdp.qty=Math.max(1,state.pdp.qty-1); render();" class="px-3.5 py-3">−</button>
+                  <span class="px-3 text-sm">${state.pdp.qty}</span>
+                  <button onclick="state.pdp.qty++; render();" class="px-3.5 py-3">+</button>
+                </div>
+                <button onclick="handlePdpAdd('${p.id}', false)" class="flex-1 py-4 bg-[#E8E6E1] text-[#0A0A0A] text-[11px] tracking-[0.22em] uppercase font-semibold hover:bg-white transition-colors">Add to Bag</button>
+                <button onclick="toggleWishlist('${p.id}')" class="px-4 py-3.5 border border-[#2A2A2E] bg-[#141414] text-lg">${saved ? '♥' : '♡'}</button>
+              </div>
+              <button onclick="handlePdpAdd('${p.id}', true)" class="w-full py-3.5 border border-[#C4C2BE] text-[#E8E6E1] text-[11px] tracking-[0.22em] uppercase font-semibold hover:bg-[#E8E6E1] hover:text-[#0A0A0A] transition-colors mb-8">Buy Now</button>
+
+              <div class="border-t border-[#2A2A2E] pt-5 space-y-2 text-xs text-[#8E8C88]">
+                <p><strong class="text-white">Materials:</strong> ${p.materials}</p>
+                <p><strong class="text-white">Shipping:</strong> Complimentary worldwide over $200 · 30-day returns.</p>
+              </div>
+            </div>
+          </div>
+
+          ${related.length ? `
+            <div class="mt-20 border-t border-[#2A2A2E] pt-14">
+              <h2 class="font-gothic text-2xl text-white tracking-wider mb-8">Related Pieces</h2>
+              <div class="grid grid-cols-2 lg:grid-cols-4 gap-5">${related.map(productCardHTML).join('')}</div>
+            </div>
+          ` : ''}
+        </div>
+      `;
+    }
+
+    function handlePdpAdd(productId, buyNow) {
+      if (!state.pdp.size) {
+        state.pdp.sizeError = true;
+        render();
+        showToast('Please select a size', 'error');
+        return;
+      }
+      addToCart(productId, state.pdp.size, state.pdp.color, state.pdp.qty, !buyNow);
+      if (buyNow) navigate('checkout');
+    }
+
+    function viewCart() {
+      const { count, subtotal, discount, shipping, total } = getCartMetrics();
+      return `
+        <div class="max-w-[1280px] mx-auto px-6 md:px-12 py-14 animate-view">
+          <h1 class="font-gothic text-3xl md:text-4xl text-white tracking-wider mb-10 border-b border-[#2A2A2E] pb-6">Shopping Bag (${count})</h1>
+          ${state.cart.length === 0 ? `
+            <div class="py-24 text-center bg-[#141414] border border-[#2A2A2E]">
+              <h2 class="font-gothic text-2xl text-white mb-2">Your bag is empty</h2>
+              <p class="text-sm text-[#8E8C88] mb-8">Explore our dark streetwear archive.</p>
+              <button onclick="navigate('shop', { category: 'All' })" class="px-8 py-4 bg-[#E8E6E1] text-[#0A0A0A] text-[11px] tracking-[0.22em] uppercase font-semibold">Continue Shopping</button>
+            </div>
+          ` : `
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+              <div class="lg:col-span-8 space-y-5">
+                ${state.cart.map(item => `
+                  <div class="flex gap-5 bg-[#141414] border border-[#2A2A2E] p-4 sm:p-5">
+                    <img src="${item.image}" alt="${item.name}" class="w-24 h-32 object-cover bg-[#0A0A0A] shrink-0" />
+                    <div class="flex-1 flex flex-col justify-between">
+                      <div class="flex justify-between gap-4">
+                        <div>
+                          <h3 class="text-sm sm:text-base font-medium text-white">${item.name}</h3>
+                          <p class="text-xs text-[#8E8C88] mt-1">Size: ${item.size} · Color: ${item.color}</p>
+                        </div>
+                        <p class="text-sm font-semibold text-white">${formatPrice(item.price * item.qty)}</p>
+                      </div>
+                      <div class="flex items-center justify-between mt-4">
+                        <div class="flex items-center border border-[#2A2A2E] bg-[#0A0A0A]">
+                          <button onclick="updateCartQty('${item.id}', -1)" class="px-3 py-1.5">−</button>
+                          <span class="px-3 text-xs">${item.qty}</span>
+                          <button onclick="updateCartQty('${item.id}', 1)" class="px-3 py-1.5">+</button>
+                        </div>
+                        <button onclick="removeFromCart('${item.id}')" class="text-xs text-[#8E8C88] hover:text-red-400">Remove</button>
+                      </div>
+                    </div>
+                  </div>
+                `).join('')}
+              </div>
+              <div class="lg:col-span-4">
+                <div class="bg-[#141414] border border-[#2A2A2E] p-6 sm:p-8 sticky top-28">
+                  <h2 class="font-gothic text-xl text-white mb-6">Summary</h2>
+                  <div class="space-y-3 text-sm border-b border-[#2A2A2E] pb-5 mb-5">
+                    <div class="flex justify-between"><span class="text-[#8E8C88]">Subtotal</span><span>${formatPrice(subtotal)}</span></div>
+                    ${state.promo ? `<div class="flex justify-between text-[#C4C2BE]"><span>Discount (${state.promo})</span><span>−${formatPrice(discount)}</span></div>` : ''}
+                    <div class="flex justify-between"><span class="text-[#8E8C88]">Shipping</span><span>${shipping === 0 ? 'Free' : formatPrice(shipping)}</span></div>
+                  </div>
+                  <div class="flex justify-between text-base font-semibold text-white mb-6"><span>Total</span><span>${formatPrice(total)}</span></div>
+                  <form onsubmit="applyPromo(event)" class="flex gap-2 mb-6">
+                    <input id="promo-input" type="text" placeholder="Code: FLUENTE10" class="flex-1 px-3 py-2.5 bg-[#0A0A0A] border border-[#2A2A2E] text-white text-xs" />
+                    <button type="submit" class="px-4 py-2.5 border border-[#C4C2BE] text-[#E8E6E1] text-[10px] tracking-[0.18em] uppercase font-semibold">Apply</button>
+                  </form>
+                  <button onclick="navigate('checkout')" class="w-full py-4 bg-[#E8E6E1] text-[#0A0A0A] text-[11px] tracking-[0.22em] uppercase font-semibold hover:bg-white">Proceed to Checkout</button>
+                </div>
+              </div>
+            </div>
+          `}
+        </div>
+      `;
+    }
+
+    function applyPromo(e) {
+      e.preventDefault();
+      const code = (document.getElementById('promo-input')?.value || '').trim().toUpperCase();
+      if (code === 'FLUENTE10') {
+        state.promo = 'FLUENTE10';
+        showToast('Promo FLUENTE10 applied (10% off)');
+        render();
+      } else {
+        showToast('Invalid code. Try FLUENTE10', 'error');
+      }
+    }
+
+    function viewWishlist() {
+      const items = PRODUCTS.filter(p => state.wishlist.includes(p.id));
+      return `
+        <div class="max-w-[1440px] mx-auto px-6 md:px-12 py-14 animate-view">
+          <h1 class="font-gothic text-3xl md:text-4xl text-white tracking-wider mb-10 border-b border-[#2A2A2E] pb-6">Wishlist (${items.length})</h1>
+          ${items.length === 0 ? `
+            <div class="py-24 text-center bg-[#141414] border border-[#2A2A2E]">
+              <p class="font-gothic text-2xl text-white mb-2">Nothing saved yet</p>
+              <button onclick="navigate('shop', { category: 'All' })" class="mt-4 px-8 py-4 bg-[#E8E6E1] text-[#0A0A0A] text-[11px] tracking-[0.22em] uppercase font-semibold">Explore Archive</button>
+            </div>
+          ` : `
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+              ${items.map(p => `
+                <div class="bg-[#141414] border border-[#2A2A2E] flex flex-col">
+                  <div class="relative aspect-[3/4] overflow-hidden">
+                    <img src="${p.images[0]}" onclick="navigate('product', { productId: '${p.id}' })" class="w-full h-full object-cover cursor-pointer grayscale-[30%]" />
+                    <button onclick="toggleWishlist('${p.id}')" class="absolute top-3 right-3 w-8 h-8 rounded-full bg-[#0A0A0A]/80 border border-[#2A2A2E] text-white">✕</button>
+                  </div>
+                  <div class="p-4 flex flex-col flex-1 justify-between">
+                    <div>
+                      <h3 class="text-sm text-white truncate">${p.name}</h3>
+                      <p class="text-sm font-semibold text-[#C4C2BE] mt-1 mb-4">${formatPrice(p.price)}</p>
+                    </div>
+                    <button onclick="addToCart('${p.id}', 'L', '${p.colors[0].name}', 1, true)" class="w-full py-2.5 bg-[#E8E6E1] text-[#0A0A0A] text-[10px] tracking-[0.2em] uppercase font-semibold">Move to Bag</button>
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+          `}
+        </div>
+      `;
+    }
+
+    function viewCheckout() {
+      const { subtotal, discount, shipping, total } = getCartMetrics();
+      return `
+        <div class="max-w-[1200px] mx-auto px-6 md:px-12 py-12 animate-view">
+          <div class="border-b border-[#2A2A2E] pb-5 mb-8">
+            <p class="text-[10px] tracking-[0.25em] uppercase text-[#C4C2BE] mb-1">Demo Checkout — No Real Payment Is Processed</p>
+            <h1 class="font-gothic text-3xl md:text-4xl text-white tracking-wider">Checkout</h1>
+          </div>
+          <form onsubmit="submitCheckout(event)" class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+            <div class="lg:col-span-7 space-y-6">
+              <div class="bg-[#141414] border border-[#2A2A2E] p-6 space-y-4">
+                <h2 class="font-gothic text-xl text-white">1. Customer & Shipping</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <input required name="firstName" placeholder="First Name *" class="px-3.5 py-2.5 bg-[#0A0A0A] border border-[#2A2A2E] text-white text-sm" />
+                  <input required name="lastName" placeholder="Last Name *" class="px-3.5 py-2.5 bg-[#0A0A0A] border border-[#2A2A2E] text-white text-sm" />
+                  <input required type="email" name="email" placeholder="Email Address *" class="px-3.5 py-2.5 bg-[#0A0A0A] border border-[#2A2A2E] text-white text-sm" />
+                  <input required name="phone" placeholder="Phone Number *" class="px-3.5 py-2.5 bg-[#0A0A0A] border border-[#2A2A2E] text-white text-sm" />
+                  <input required name="street" placeholder="Street Address *" class="sm:col-span-2 px-3.5 py-2.5 bg-[#0A0A0A] border border-[#2A2A2E] text-white text-sm" />
+                  <input required name="city" value="Islamabad" placeholder="City *" class="px-3.5 py-2.5 bg-[#0A0A0A] border border-[#2A2A2E] text-white text-sm" />
+                  <input required name="country" value="Pakistan" placeholder="Country *" class="px-3.5 py-2.5 bg-[#0A0A0A] border border-[#2A2A2E] text-white text-sm" />
+                </div>
+              </div>
+              <div class="bg-[#141414] border border-[#2A2A2E] p-6 space-y-4">
+                <h2 class="font-gothic text-xl text-white">2. Payment (Demo)</h2>
+                <select name="payment" class="w-full px-3.5 py-2.5 bg-[#0A0A0A] border border-[#2A2A2E] text-white text-sm">
+                  <option value="Simulated Card Payment (Demo)">Card Payment (Simulated Demo)</option>
+                  <option value="Cash on Delivery (Demo)">Cash on Delivery (Demo)</option>
+                </select>
+                <input name="cardNumber" placeholder="Demo Card Number (optional for demo)" class="w-full px-3.5 py-2.5 bg-[#0A0A0A] border border-[#2A2A2E] text-white text-sm" />
+              </div>
+            </div>
+            <div class="lg:col-span-5">
+              <div class="bg-[#141414] border border-[#2A2A2E] p-6 sticky top-28">
+                <h2 class="font-gothic text-xl text-white mb-5">Order Summary</h2>
+                <div class="space-y-2 text-sm border-b border-[#2A2A2E] pb-4 mb-4">
+                  <div class="flex justify-between"><span class="text-[#8E8C88]">Subtotal</span><span>${formatPrice(subtotal)}</span></div>
+                  ${state.promo ? `<div class="flex justify-between text-[#C4C2BE]"><span>Discount</span><span>−${formatPrice(discount)}</span></div>` : ''}
+                  <div class="flex justify-between"><span class="text-[#8E8C88]">Shipping</span><span>${shipping === 0 ? 'Free' : formatPrice(shipping)}</span></div>
+                </div>
+                <div class="flex justify-between text-base font-semibold text-white mb-6"><span>Total</span><span>${formatPrice(total)}</span></div>
+                <button type="submit" class="w-full py-4 bg-[#E8E6E1] text-[#0A0A0A] text-[11px] tracking-[0.22em] uppercase font-semibold hover:bg-white">Place Demo Order</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      `;
+    }
+
+    function submitCheckout(e) {
+      e.preventDefault();
+      const fd = new FormData(e.target);
+      const { total } = getCartMetrics();
+      const order = {
+        id: `FLT-2026-${Math.floor(1000 + Math.random() * 9000)}`,
+        date: new Date().toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' }),
+        customer: `${fd.get('firstName')} ${fd.get('lastName')}`,
+        email: fd.get('email'),
+        address: `${fd.get('street')}, ${fd.get('city')}, ${fd.get('country')}`,
+        payment: fd.get('payment'),
+        items: [...state.cart],
+        total
+      };
+      state.orders.unshift(order);
+      state.lastOrder = order;
+      state.cart = [];
+      state.promo = null;
+      saveState();
+      updateBadges();
+      navigate('confirmation');
+    }
+
+    function viewConfirmation() {
+      const o = state.lastOrder;
+      return `
+        <div class="max-w-2xl mx-auto px-6 py-20 text-center animate-view">
+          <div class="bg-[#141414] border border-[#2A2A2E] p-10">
+            <div class="w-12 h-12 rounded-full bg-[#1C1C1E] border border-[#C4C2BE] flex items-center justify-center mx-auto mb-5 text-white text-xl">✓</div>
+            <p class="text-[11px] tracking-[0.26em] uppercase text-[#8E8C88] mb-2">Order Confirmed</p>
+            <h1 class="font-gothic text-3xl text-white mb-2">Thank You</h1>
+            <p class="text-xs tracking-[0.2em] uppercase text-[#C4C2BE] mb-6">Reference: ${o?.id || 'FLT-2026-0001'}</p>
+            ${o ? `
+              <div class="text-left border-y border-[#2A2A2E] py-5 space-y-2 text-sm mb-8">
+                <div class="flex justify-between"><span class="text-[#8E8C88]">Customer</span><span>${o.customer}</span></div>
+                <div class="flex justify-between"><span class="text-[#8E8C88]">Address</span><span class="text-right max-w-[260px]">${o.address}</span></div>
+                <div class="flex justify-between"><span class="text-[#8E8C88]">Payment</span><span>${o.payment}</span></div>
+                <div class="flex justify-between font-semibold text-white pt-2"><span>Total</span><span>${formatPrice(o.total)}</span></div>
+              </div>
+            ` : ''}
+            <button onclick="navigate('home')" class="px-8 py-4 bg-[#E8E6E1] text-[#0A0A0A] text-[11px] tracking-[0.22em] uppercase font-semibold">Continue Shopping</button>
+          </div>
+        </div>
+      `;
+    }
+
+    function viewAccount() {
+      if (!state.demoUser) {
+        return `
+          <div class="max-w-md mx-auto px-6 py-20 animate-view">
+            <div class="bg-[#141414] border border-[#2A2A2E] p-8">
+              <p class="text-[10px] tracking-[0.24em] uppercase text-[#8E8C88] text-center mb-2">Demo Authentication</p>
+              <h1 class="font-gothic text-2xl text-white text-center mb-6">Account Access</h1>
+              <form onsubmit="handleDemoLogin(event)" class="space-y-4">
+                <input name="name" placeholder="Full Name" class="w-full px-4 py-3 bg-[#0A0A0A] border border-[#2A2A2E] text-white text-sm" />
+                <input required type="email" name="email" placeholder="Email Address *" class="w-full px-4 py-3 bg-[#0A0A0A] border border-[#2A2A2E] text-white text-sm" />
+                <p class="text-[11px] text-[#8E8C88]">No real password is required or stored in localStorage.</p>
+                <button type="submit" class="w-full py-3.5 bg-[#E8E6E1] text-[#0A0A0A] text-[11px] tracking-[0.22em] uppercase font-semibold">Sign In (Demo)</button>
+              </form>
+            </div>
+          </div>
+        `;
+      }
+      return `
+        <div class="max-w-5xl mx-auto px-6 md:px-12 py-14 animate-view">
+          <div class="flex flex-wrap justify-between items-end border-b border-[#2A2A2E] pb-6 mb-10 gap-4">
+            <div>
+              <p class="text-[11px] tracking-[0.25em] uppercase text-[#8E8C88]">Demo Profile</p>
+              <h1 class="font-gothic text-3xl text-white">Welcome, ${state.demoUser.name}</h1>
+            </div>
+            <button onclick="state.demoUser=null; saveState(); render();" class="text-xs uppercase tracking-[0.18em] text-[#8E8C88] hover:text-white">Logout</button>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="bg-[#141414] border border-[#2A2A2E] p-6">
+              <h2 class="font-gothic text-xl text-white mb-3">Profile</h2>
+              <p class="text-sm text-white">${state.demoUser.name}</p>
+              <p class="text-xs text-[#8E8C88] mt-1">${state.demoUser.email}</p>
+            </div>
+            <div class="md:col-span-2 bg-[#141414] border border-[#2A2A2E] p-6">
+              <h2 class="font-gothic text-xl text-white mb-4">Order History (${state.orders.length})</h2>
+              ${state.orders.length === 0
+                ? `<p class="text-sm text-[#8E8C88]">No orders placed yet.</p>`
+                : state.orders.map(o => `
+                  <div class="border border-[#2A2A2E] bg-[#0A0A0A] p-4 mb-3 flex justify-between text-sm">
+                    <div><p class="font-semibold text-white">${o.id}</p><p class="text-xs text-[#8E8C88]">${o.date}</p></div>
+                    <p class="font-semibold text-[#C4C2BE]">${formatPrice(o.total)}</p>
+                  </div>
+                `).join('')
+              }
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function handleDemoLogin(e) {
+      e.preventDefault();
+      const fd = new FormData(e.target);
+      const email = fd.get('email');
+      state.demoUser = { name: fd.get('name') || email.split('@')[0], email };
+      saveState();
+      showToast(`Signed in as ${state.demoUser.name} (Demo)`);
+      render();
+    }
+
+    function viewAbout() {
+      return `
+        <div class="max-w-[1440px] mx-auto px-6 md:px-12 py-16 md:py-24 grid grid-cols-1 lg:grid-cols-2 gap-14 items-center animate-view">
+          <div>
+            <p class="text-[11px] tracking-[0.3em] uppercase text-[#8E8C88] mb-3">Ethos</p>
+            <h1 class="font-gothic text-4xl md:text-5xl text-white tracking-wider leading-tight mb-6">Built In <span class="text-[#8E8C88]">Shadow</span></h1>
+            <p class="text-sm md:text-base text-[#8E8C88] leading-relaxed mb-5">FLUENTÉ rejects fleeting trends in favor of brutalist monochrome uniforms. Heavyweight 520 GSM fleece, raw selvedge denim, and matte full-grain leather form the backbone of every release.</p>
+            <p class="text-sm md:text-base text-[#8E8C88] leading-relaxed mb-8">Crafted strictly around core men's and unisex silhouettes—hoodies, sweatshirts, jackets, trousers, and jeans—finished in obsidian, washed charcoal, slate, and ash grey.</p>
+            <button onclick="navigate('shop', { category: 'All' })" class="px-8 py-4 bg-[#E8E6E1] text-[#0A0A0A] text-[11px] tracking-[0.22em] uppercase font-semibold">Shop the Archive</button>
+          </div>
+          <div class="aspect-[4/5] overflow-hidden border border-[#2A2A2E] bg-[#141414]">
+            <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=1000&q=85" alt="FLUENTÉ Craft" class="w-full h-full object-cover grayscale contrast-125" />
+          </div>
+        </div>
+      `;
+    }
+
+    function viewContact() {
+      return `
+        <div class="max-w-5xl mx-auto px-6 md:px-12 py-16 animate-view">
+          <div class="text-center mb-14">
+            <p class="text-[11px] tracking-[0.28em] uppercase text-[#8E8C88] mb-2">Support</p>
+            <h1 class="font-gothic text-4xl text-white tracking-wider">Contact FLUENTÉ</h1>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-10">
+            <div class="md:col-span-5 bg-[#141414] border border-[#2A2A2E] p-8 space-y-4 text-sm text-[#8E8C88]">
+              <h2 class="font-gothic text-xl text-white mb-4">Studio Details</h2>
+              <p><strong class="text-white">Email:</strong> support@fluente.example</p>
+              <p><strong class="text-white">Phone:</strong> +92 300 1234567</p>
+              <p><strong class="text-white">Location:</strong> Islamabad, Pakistan</p>
+            </div>
+            <div class="md:col-span-7 bg-[#141414] border border-[#2A2A2E] p-8">
+              <form onsubmit="handleContactSubmit(event)" class="space-y-4">
+                <input required placeholder="Full Name *" class="w-full px-4 py-3 bg-[#0A0A0A] border border-[#2A2A2E] text-white text-sm" />
+                <input required type="email" placeholder="Email Address *" class="w-full px-4 py-3 bg-[#0A0A0A] border border-[#2A2A2E] text-white text-sm" />
+                <input placeholder="Subject" class="w-full px-4 py-3 bg-[#0A0A0A] border border-[#2A2A2E] text-white text-sm" />
+                <textarea required rows="4" placeholder="Message *" class="w-full px-4 py-3 bg-[#0A0A0A] border border-[#2A2A2E] text-white text-sm"></textarea>
+                <button type="submit" class="px-8 py-3.5 bg-[#E8E6E1] text-[#0A0A0A] text-[11px] tracking-[0.22em] uppercase font-semibold hover:bg-white">Send Inquiry</button>
+              </form>
+              <p id="contact-success" class="hidden mt-4 text-xs text-[#C4C2BE]">Thank you — your message has been received (Demo).</p>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function handleHomeNewsletter(e) {
+      e.preventDefault();
+      const val = document.getElementById('home-nl-email').value.trim();
+      const msg = document.getElementById('home-nl-msg');
+      msg.classList.remove('hidden');
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)) {
+        msg.textContent = 'Please enter a valid email address.';
+        msg.className = 'mt-3 text-xs text-red-400';
+      } else {
+        msg.textContent = 'Access granted. Use code FLUENTE10 for 10% off.';
+        msg.className = 'mt-3 text-xs text-[#E8E6E1]';
+        e.target.reset();
+      }
+    }
+
+    function handleFooterNewsletter(e) {
+      e.preventDefault();
+      const val = document.getElementById('footer-nl-email').value.trim();
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)) {
+        showToast('Enter a valid email address', 'error');
+      } else {
+        showToast('Subscribed! Code: FLUENTE10');
+        e.target.reset();
+      }
+    }
+
+    function handleContactSubmit(e) {
+      e.preventDefault();
+      document.getElementById('contact-success').classList.remove('hidden');
+      showToast('Inquiry submitted (Demo)');
+      e.target.reset();
+    }
+
+    // ========================================================================
+    // 5. MAIN RENDER LOOP
+    // ========================================================================
+    function render() {
+      const main = document.getElementById('app-main');
+      if (!main) return;
+      if (state.view === 'home') main.innerHTML = viewHome();
+      else if (state.view === 'shop') main.innerHTML = viewShop();
+      else if (state.view === 'product') main.innerHTML = viewProduct();
+      else if (state.view === 'cart') main.innerHTML = viewCart();
+      else if (state.view === 'wishlist') main.innerHTML = viewWishlist();
+      else if (state.view === 'checkout') main.innerHTML = viewCheckout();
+      else if (state.view === 'confirmation') main.innerHTML = viewConfirmation();
+      else if (state.view === 'account') main.innerHTML = viewAccount();
+      else if (state.view === 'about') main.innerHTML = viewAbout();
+      else if (state.view === 'contact') main.innerHTML = viewContact();
+      updateBadges();
+    }
+
+    // Initial boot
+    document.addEventListener('DOMContentLoaded', render);
+  </script>
+</body>
+</html>
