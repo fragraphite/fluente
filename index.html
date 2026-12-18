@@ -148,7 +148,7 @@
       </nav>
 
 <!-- Right: Action Icons -->
-<div class="flex items-center gap-0.5 sm:gap-3 text-[#E8E6E1] shrink-0">
+<div class="flex items-center gap-0 sm:gap-3 text-[#E8E6E1] shrink-0">
   <button onclick="openSearch()" class="p-1.5 sm:p-2 hover:text-white transition-colors" aria-label="Search">
     <svg class="w-[17px] h-[17px] sm:w-[18px] sm:h-[18px]" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path stroke-linecap="round" d="m20 20-3.5-3.5"/></svg>
   </button>
@@ -160,8 +160,9 @@
     <svg class="w-[17px] h-[17px] sm:w-[18px] sm:h-[18px]" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 7h12l1 13H5L6 7z"/><path stroke-linecap="round" d="M9 7a3 3 0 0 1 6 0"/></svg>
     <span id="cart-badge" class="hidden absolute top-0 right-0 sm:top-0.5 sm:right-0.5 w-3.5 h-3.5 sm:w-4 sm:h-4 rounded-full bg-[#E8E6E1] text-[#0A0A0A] text-[8px] sm:text-[9px] font-bold flex items-center justify-center">0</span>
   </button>
-  <button onclick="navigate('account')" class="p-1.5 sm:p-2 hover:text-white transition-colors" aria-label="Account">
-    <svg class="w-[17px] h-[17px] sm:w-[18px] sm:h-[18px]" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path stroke-linecap="round" d="M4 20c1.5-4 5-6 8-6s6.5 2 8 6"/></svg>
+  <!-- Hidden on mobile, visible on tablet/desktop -->
+  <button onclick="navigate('account')" class="hidden sm:inline-flex p-1.5 sm:p-2 hover:text-white transition-colors" aria-label="Account">
+    <svg class="w-[18px] h-[18px]" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path stroke-linecap="round" d="M4 20c1.5-4 5-6 8-6s6.5 2 8 6"/></svg>
   </button>
 </div>
     </div>
