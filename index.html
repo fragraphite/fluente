@@ -147,23 +147,23 @@
         <button onclick="navigate('contact')" class="nav-link text-[#8E8C88] hover:text-white transition-colors">Contact</button>
       </nav>
 
-      <!-- Right: Action Icons -->
-      <div class="flex items-center gap-1.5 sm:gap-3 text-[#E8E6E1]">
-        <button onclick="openSearch()" class="p-2 hover:text-white transition-colors" aria-label="Search">
-          <svg class="w-[18px] h-[18px]" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path stroke-linecap="round" d="m20 20-3.5-3.5"/></svg>
-        </button>
-        <button onclick="navigate('wishlist')" class="relative p-2 hover:text-white transition-colors" aria-label="Wishlist">
-          <svg class="w-[18px] h-[18px]" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
-          <span id="wishlist-badge" class="hidden absolute top-0.5 right-0.5 w-4 h-4 rounded-full bg-[#E8E6E1] text-[#0A0A0A] text-[9px] font-bold flex items-center justify-center">0</span>
-        </button>
-        <button onclick="openCartDrawer()" class="relative p-2 hover:text-white transition-colors" aria-label="Shopping Bag">
-          <svg class="w-[18px] h-[18px]" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 7h12l1 13H5L6 7z"/><path stroke-linecap="round" d="M9 7a3 3 0 0 1 6 0"/></svg>
-          <span id="cart-badge" class="hidden absolute top-0.5 right-0.5 w-4 h-4 rounded-full bg-[#E8E6E1] text-[#0A0A0A] text-[9px] font-bold flex items-center justify-center">0</span>
-        </button>
-        <button onclick="navigate('account')" class="p-2 hover:text-white transition-colors" aria-label="Account">
-          <svg class="w-[18px] h-[18px]" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path stroke-linecap="round" d="M4 20c1.5-4 5-6 8-6s6.5 2 8 6"/></svg>
-        </button>
-      </div>
+<!-- Right: Action Icons -->
+<div class="flex items-center gap-0.5 sm:gap-3 text-[#E8E6E1] shrink-0">
+  <button onclick="openSearch()" class="p-1.5 sm:p-2 hover:text-white transition-colors" aria-label="Search">
+    <svg class="w-[17px] h-[17px] sm:w-[18px] sm:h-[18px]" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path stroke-linecap="round" d="m20 20-3.5-3.5"/></svg>
+  </button>
+  <button onclick="navigate('wishlist')" class="relative p-1.5 sm:p-2 hover:text-white transition-colors" aria-label="Wishlist">
+    <svg class="w-[17px] h-[17px] sm:w-[18px] sm:h-[18px]" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+    <span id="wishlist-badge" class="hidden absolute top-0 right-0 sm:top-0.5 sm:right-0.5 w-3.5 h-3.5 sm:w-4 sm:h-4 rounded-full bg-[#E8E6E1] text-[#0A0A0A] text-[8px] sm:text-[9px] font-bold flex items-center justify-center">0</span>
+  </button>
+  <button onclick="openCartDrawer()" class="relative p-1.5 sm:p-2 hover:text-white transition-colors" aria-label="Shopping Bag">
+    <svg class="w-[17px] h-[17px] sm:w-[18px] sm:h-[18px]" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 7h12l1 13H5L6 7z"/><path stroke-linecap="round" d="M9 7a3 3 0 0 1 6 0"/></svg>
+    <span id="cart-badge" class="hidden absolute top-0 right-0 sm:top-0.5 sm:right-0.5 w-3.5 h-3.5 sm:w-4 sm:h-4 rounded-full bg-[#E8E6E1] text-[#0A0A0A] text-[8px] sm:text-[9px] font-bold flex items-center justify-center">0</span>
+  </button>
+  <button onclick="navigate('account')" class="p-1.5 sm:p-2 hover:text-white transition-colors" aria-label="Account">
+    <svg class="w-[17px] h-[17px] sm:w-[18px] sm:h-[18px]" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path stroke-linecap="round" d="M4 20c1.5-4 5-6 8-6s6.5 2 8 6"/></svg>
+  </button>
+</div>
     </div>
   </header>
 
